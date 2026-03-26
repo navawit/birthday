@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday</title>
+    <link rel="stylesheet" href="hbd.css">
+</head>
+<body>
+    <div class="floating-container" id="floatingContainer" aria-hidden="true"></div>
+
+    <main class="app-shell">
+        <section class="page active" id="page1">
+            <div class="panel hero-panel">
+                <p class="eyebrow">Birthday Surprise</p>
+                <h1>Happy Birthday</h1>
+                <p class="lead">
+                    A small page filled with balloons, memories, and a message made just for you.
+                </p>
+                <div class="actions">
+                    <button type="button" class="button primary" data-next="page2">Open Letter</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="page2">
+            <div class="panel letter-panel">
+                <p class="eyebrow">My Letter</p>
+                <h2>For You</h2>
+                <p class="message">
+                    My dear,
+                    <br><br>
+                    You bring warmth, joy, and calm into every moment.
+                    Thank you for the smiles, the care, and the memories we keep making together.
+                    I hope this year gives you everything beautiful that your heart deserves.
+                    <br><br>
+                    <span class="highlight">I love you forever.</span>
+                </p>
+                <div class="actions">
+                    <button type="button" class="button secondary" data-back="page1">Back</button>
+                    <button type="button" class="button primary" data-next="page3">Next Page</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="page3">
+            <div class="panel gallery-panel">
+                <p class="eyebrow">Memories</p>
+                <h2>Photo Wall</h2>
+                <p class="lead">A final page with all the moments floating around this celebration.</p>
+                <div class="photo-grid" id="photoGrid"></div>
+                <div class="actions">
+                    <button type="button" class="button secondary" data-back="page2">Back</button>
+                    <button type="button" class="button ghost" data-next="page1">Start Again</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="hbd.js"></script>
+</body>
+</html>
